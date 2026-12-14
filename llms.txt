@@ -1,0 +1,17 @@
+---
+---
+# Marcos Martínez-Fernández
+
+Chemist and postdoctoral researcher (Humboldt fellow) at Heinrich Heine University Düsseldorf, Germany. PhD from Universidad Complutense de Madrid (2024).
+Expertise: covalent organic frameworks (COFs), porous organic cages, porous materials, electrocatalysis (oxygen and CO2 reduction), photocatalysis, sensors, nanomaterials.
+Current work: tailoring COFs across their hierarchical organisation (chemical structure, pore environment, crystal morphology) for catalysis, gas separation and sensors.
+E-mail: {{ site.email }}
+ORCID: 0000-0001-7447-491X
+Website and contact: {{ site.url }}/#contact
+
+PhD cum laude with International Mention, Universidad Complutense de Madrid. Awards: GEEN-RSEQ Doctorate Award 2024, UCM Extraordinary Doctorate Award, Alexander von Humboldt Fellowship.
+Research in Germany Testimonial (2026-2027), with the DAAD.
+
+## Publications
+{% for p in site.data.publications %}
+- {{ p.title }} ({{ p.year }}, {{ p.journal }}){% if p.doi != "" %} https://doi.org/{{ p.doi }}{% endif %}{% endfor %}

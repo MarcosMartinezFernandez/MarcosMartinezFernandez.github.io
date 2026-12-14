@@ -1,0 +1,13 @@
+# Institutions on the map. x and y are map coordinates: x=(longitude+180)*10, y=(90-latitude)*10
+# kind: paper = co-authored publications, stay = place where I worked
+- {city: "Düsseldorf", country: "Germany", x: 1867.9, y: 388.1, names: "Heinrich Heine University Düsseldorf"}
+- {city: "Madrid", country: "Spain", x: 1763.0, y: 495.8, names: "Universidad Complutense de Madrid · Universidad Autónoma de Madrid · IMDEA Nanociencia · ICMM-CSIC · IQOG-CSIC · ICTP-CSIC · IQM-CSIC · Universidad Rey Juan Carlos"}
+- {city: "Valencia", country: "Spain", x: 1796.2, y: 505.3, names: "Universitat Politècnica de València · Universitat de València · IIS La Fe · Centro de Investigación Príncipe Felipe"}
+- {city: "Tarragona", country: "Spain", x: 1812.5, y: 488.8, names: "Institut Català d’Investigació Química (ICIQ)"}
+- {city: "San Sebastián", country: "Spain", x: 1780.2, y: 466.8, names: "POLYMAT, University of the Basque Country · CIDETEC"}
+- {city: "Granada", country: "Spain", x: 1764.0, y: 528.2, names: "Universidad de Granada"}
+- {city: "Málaga", country: "Spain", x: 1755.8, y: 532.8, names: "Universidad de Málaga"}
+- {city: "La Laguna", country: "Spain", x: 1636.8, y: 615.2, names: "Universidad de La Laguna"}
+- {city: "Pau", country: "France", x: 1796.3, y: 466.9, names: "Université de Pau et des Pays de l’Adour (IPREM, CNRS)"}
+- {city: "Braga", country: "Portugal", x: 1716.0, y: 484.5, names: "International Iberian Nanotechnology Laboratory (INL)"}
+- {city: "Kyoto", country: "Japan", x: 3157.7, y: 549.7, names: "Kyoto University"}
