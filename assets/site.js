@@ -1,7 +1,7 @@
 document.documentElement.classList.add('js');
 // animations follow the system setting, and can be switched on or off by the visitor
 const root=document.documentElement, motion=document.getElementById('motion');
-let anim=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+let anim=true;
 try{const v=localStorage.getItem('anim');if(v)anim=v==='on';}catch(e){}
 function setAnim(on){
   anim=on;root.classList.toggle('anim',on);
